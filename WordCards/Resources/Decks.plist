@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>cards</key>
+		<array>
+			<dict>
+				<key>example</key>
+				<string>I have a dentist appointment at three.</string>
+				<key>meaning</key>
+				<string>预约</string>
+				<key>word</key>
+				<string>appointment</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I need to pick up some groceries on the way home.</string>
+				<key>meaning</key>
+				<string>食品杂货</string>
+				<key>word</key>
+				<string>groceries</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I'll do the laundry tonight.</string>
+				<key>meaning</key>
+				<string>要洗的衣服</string>
+				<key>word</key>
+				<string>laundry</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Our new neighbor brought us some cookies.</string>
+				<key>meaning</key>
+				<string>邻居</string>
+				<key>word</key>
+				<string>neighbor</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>What are you doing this weekend?</string>
+				<key>meaning</key>
+				<string>周末</string>
+				<key>word</key>
+				<string>weekend</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>The forecast says it will rain tomorrow.</string>
+				<key>meaning</key>
+				<string>天气预报</string>
+				<key>word</key>
+				<string>forecast</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Don't forget your umbrella.</string>
+				<key>meaning</key>
+				<string>雨伞</string>
+				<key>word</key>
+				<string>umbrella</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>My commute takes about forty minutes.</string>
+				<key>meaning</key>
+				<string>通勤</string>
+				<key>word</key>
+				<string>commute</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Sorry I'm late, the traffic was terrible.</string>
+				<key>meaning</key>
+				<string>路上的车流</string>
+				<key>word</key>
+				<string>traffic</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Can you send me the recipe?</string>
+				<key>meaning</key>
+				<string>食谱</string>
+				<key>word</key>
+				<string>recipe</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>We had leftovers for lunch.</string>
+				<key>meaning</key>
+				<string>剩饭剩菜</string>
+				<key>word</key>
+				<string>leftovers</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Let's order delivery tonight.</string>
+				<key>meaning</key>
+				<string>外卖；送货</string>
+				<key>word</key>
+				<string>delivery</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>A package came for you today.</string>
+				<key>meaning</key>
+				<string>包裹</string>
+				<key>word</key>
+				<string>package</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>My phone battery is almost dead.</string>
+				<key>meaning</key>
+				<string>电池；电量</string>
+				<key>word</key>
+				<string>battery</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Can I borrow your charger?</string>
+				<key>meaning</key>
+				<string>充电器</string>
+				<key>word</key>
+				<string>charger</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I forgot my password again.</string>
+				<key>meaning</key>
+				<string>密码</string>
+				<key>word</key>
+				<string>password</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I have a headache, so I'm going to bed early.</string>
+				<key>meaning</key>
+				<string>头痛</string>
+				<key>word</key>
+				<string>headache</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I try to exercise three times a week.</string>
+				<key>meaning</key>
+				<string>锻炼</string>
+				<key>word</key>
+				<string>exercise</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Reading before bed is a good habit.</string>
+				<key>meaning</key>
+				<string>习惯</string>
+				<key>word</key>
+				<string>habit</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>The deadline is next Friday.</string>
+				<key>meaning</key>
+				<string>截止日期</string>
+				<key>word</key>
+				<string>deadline</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>The meeting has been moved to two o'clock.</string>
+				<key>meaning</key>
+				<string>会议</string>
+				<key>word</key>
+				<string>meeting</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>My colleague helped me with the report.</string>
+				<key>meaning</key>
+				<string>同事</string>
+				<key>word</key>
+				<string>colleague</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Can I borrow your pen for a second?</string>
+				<key>meaning</key>
+				<string>借（别人的东西）</string>
+				<key>word</key>
+				<string>borrow</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Remind me to call my mom tonight.</string>
+				<key>meaning</key>
+				<string>提醒</string>
+				<key>word</key>
+				<string>remind</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Please keep your room tidy.</string>
+				<key>meaning</key>
+				<string>整洁的</string>
+				<key>word</key>
+				<string>tidy</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I have a few errands to run this afternoon.</string>
+				<key>meaning</key>
+				<string>跑腿的小事</string>
+				<key>word</key>
+				<string>errand</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>We celebrated her birthday at home.</string>
+				<key>meaning</key>
+				<string>庆祝</string>
+				<key>word</key>
+				<string>celebrate</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>What's your favorite movie?</string>
+				<key>meaning</key>
+				<string>最喜欢的</string>
+				<key>word</key>
+				<string>favorite</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I skipped lunch and I'm starving.</string>
+				<key>meaning</key>
+				<string>饿极了</string>
+				<key>word</key>
+				<string>starving</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I'm exhausted after such a long day.</string>
+				<key>meaning</key>
+				<string>累坏了</string>
+				<key>word</key>
+				<string>exhausted</string>
+			</dict>
+		</array>
+		<key>id</key>
+		<string>daily</string>
+		<key>symbol</key>
+		<string>house</string>
+		<key>title</key>
+		<string>日常英语</string>
+	</dict>
+	<dict>
+		<key>cards</key>
+		<array>
+			<dict>
+				<key>example</key>
+				<string>May I see your passport, please?</string>
+				<key>meaning</key>
+				<string>护照</string>
+				<key>word</key>
+				<string>passport</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Your boarding pass is on your phone.</string>
+				<key>meaning</key>
+				<string>登机牌</string>
+				<key>word</key>
+				<string>boarding pass</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>The departure time has changed to 9:40.</string>
+				<key>meaning</key>
+				<string>出发</string>
+				<key>word</key>
+				<string>departure</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I'll meet you in the arrival hall.</string>
+				<key>meaning</key>
+				<string>到达</string>
+				<key>word</key>
+				<string>arrival</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Our flight has a two-hour delay.</string>
+				<key>meaning</key>
+				<string>延误</string>
+				<key>word</key>
+				<string>delay</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>My luggage hasn't come out yet.</string>
+				<key>meaning</key>
+				<string>行李</string>
+				<key>word</key>
+				<string>luggage</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>We went through customs quickly.</string>
+				<key>meaning</key>
+				<string>海关</string>
+				<key>word</key>
+				<string>customs</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Could I have an aisle seat?</string>
+				<key>meaning</key>
+				<string>靠过道的座位</string>
+				<key>word</key>
+				<string>aisle seat</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I have a reservation under the name Li.</string>
+				<key>meaning</key>
+				<string>预订</string>
+				<key>word</key>
+				<string>reservation</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Can we check in early?</string>
+				<key>meaning</key>
+				<string>办理入住</string>
+				<key>word</key>
+				<string>check in</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Checkout is at noon.</string>
+				<key>meaning</key>
+				<string>退房</string>
+				<key>word</key>
+				<string>checkout</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Could I have a receipt, please?</string>
+				<key>meaning</key>
+				<string>收据</string>
+				<key>word</key>
+				<string>receipt</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Where can I exchange money?</string>
+				<key>meaning</key>
+				<string>兑换</string>
+				<key>word</key>
+				<string>exchange</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>The subway is faster than a taxi at this hour.</string>
+				<key>meaning</key>
+				<string>地铁</string>
+				<key>word</key>
+				<string>subway</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Transfer to Line 2 at the next station.</string>
+				<key>meaning</key>
+				<string>换乘</string>
+				<key>word</key>
+				<string>transfer</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>The train leaves from platform 4.</string>
+				<key>meaning</key>
+				<string>站台</string>
+				<key>word</key>
+				<string>platform</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>A round trip ticket is cheaper.</string>
+				<key>meaning</key>
+				<string>往返</string>
+				<key>word</key>
+				<string>round trip</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Just a one-way ticket, please.</string>
+				<key>meaning</key>
+				<string>单程的</string>
+				<key>word</key>
+				<string>one-way</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Let's check the bus schedule.</string>
+				<key>meaning</key>
+				<string>时刻表</string>
+				<key>word</key>
+				<string>schedule</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Is this the right direction to the museum?</string>
+				<key>meaning</key>
+				<string>方向</string>
+				<key>word</key>
+				<string>direction</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Is there a pharmacy nearby?</string>
+				<key>meaning</key>
+				<string>附近的</string>
+				<key>word</key>
+				<string>nearby</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Could we see the menu, please?</string>
+				<key>meaning</key>
+				<string>菜单</string>
+				<key>word</key>
+				<string>menu</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Do you have any vegetarian dishes?</string>
+				<key>meaning</key>
+				<string>素食的</string>
+				<key>word</key>
+				<string>vegetarian</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Can we get the bill, please?</string>
+				<key>meaning</key>
+				<string>账单</string>
+				<key>word</key>
+				<string>bill</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Is the tip included?</string>
+				<key>meaning</key>
+				<string>小费</string>
+				<key>word</key>
+				<string>tip</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I bought a souvenir for my mom.</string>
+				<key>meaning</key>
+				<string>纪念品</string>
+				<key>word</key>
+				<string>souvenir</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Is there a student discount?</string>
+				<key>meaning</key>
+				<string>折扣</string>
+				<key>word</key>
+				<string>discount</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>I'd like a refund for this ticket.</string>
+				<key>meaning</key>
+				<string>退款</string>
+				<key>word</key>
+				<string>refund</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Where is the lost and found?</string>
+				<key>meaning</key>
+				<string>失物招领处</string>
+				<key>word</key>
+				<string>lost and found</string>
+			</dict>
+			<dict>
+				<key>example</key>
+				<string>Call this number in an emergency.</string>
+				<key>meaning</key>
+				<string>紧急情况</string>
+				<key>word</key>
+				<string>emergency</string>
+			</dict>
+		</array>
+		<key>id</key>
+		<string>travel</string>
+		<key>symbol</key>
+		<string>airplane</string>
+		<key>title</key>
+		<string>旅行英语</string>
+	</dict>
+</array>
+</plist>

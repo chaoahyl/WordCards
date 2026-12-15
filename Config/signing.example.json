@@ -1,0 +1,30 @@
+[
+  {
+    "op": "set",
+    "owner": "WordCards",
+    "config": "Debug",
+    "key": "PRODUCT_BUNDLE_IDENTIFIER",
+    "value": "com.example.wordcards"
+  },
+  {
+    "op": "set",
+    "owner": "WordCards",
+    "config": "Release",
+    "key": "PRODUCT_BUNDLE_IDENTIFIER",
+    "value": "com.example.wordcards"
+  },
+  {
+    "op": "set",
+    "owner": "WordCards",
+    "config": "Debug",
+    "key": "DEVELOPMENT_TEAM",
+    "value": "YOUR_TEAM_ID"
+  },
+  {
+    "op": "set",
+    "owner": "WordCards",
+    "config": "Release",
+    "key": "DEVELOPMENT_TEAM",
+    "value": "YOUR_TEAM_ID"
+  }
+]
