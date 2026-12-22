@@ -29,11 +29,11 @@
 
 ## 开发环境与个人配置
 
-工程使用 [KXBuild](https://kxbuild.net/) 开发，用「iOS 应用（Objective-C · UIKit）」模板新建。阅读源码不需要填写作者的账号；构建、签名和真机运行时，使用者需要自行准备工具许可及适用的签名材料。
+工程使用 [KXApp](https://www.kxapp.com/) 开发，用「iOS 应用（Objective-C · UIKit）」模板新建。阅读源码不需要填写作者的账号；构建、签名和真机运行时，使用者需要自行准备工具许可及适用的签名材料。
 
 ### 1. 安装工具
 
-按 KXBuild 官网说明安装工具，并完成自己的许可配置。根目录的 `buildServer.json` 和 `AGENTS.md` 由编辑器插件生成，已排除在 Git 之外；克隆项目后由自己的编辑器环境重新生成。
+按 KXApp 官网说明安装工具，并完成自己的许可配置。根目录的 `buildServer.json` 和 `AGENTS.md` 由编辑器插件生成，已排除在 Git 之外；克隆项目后由自己的编辑器环境重新生成。
 
 ### 2. 配置应用标识与开发者团队
 
@@ -46,8 +46,8 @@ Copy-Item Config/signing.example.json Config/signing.local.json
 修改 `Config/signing.local.json` 中的 `com.example.wordcards` 和 `YOUR_TEAM_ID`，分别填写自己可用的 Bundle ID 和 Apple Developer Team ID。Debug、Release 两组配置都需要替换，并与自己的描述文件匹配。
 
 ```powershell
-kxbuild project settings dump WordCards.xcodeproj --ops Config/signing.local.json --json
-kxbuild project settings apply WordCards.xcodeproj --ops Config/signing.local.json --json
+kxapp project settings dump WordCards.xcodeproj --ops Config/signing.local.json --json
+kxapp project settings apply WordCards.xcodeproj --ops Config/signing.local.json --json
 ```
 
 `dump --ops` 只预览不写入，`apply` 会更新本地工程文件。不要手动编辑 `project.pbxproj`。原项目标识 `so.phonegame.wordcards` 不能当成使用者自己的签名授权。
@@ -66,8 +66,8 @@ Copy-Item Config/password.properties.example keychain/password.properties
 ### 4. 构建与真机运行
 
 ```powershell
-kxbuild build WordCards.xcodeproj --json --no-ipa
-kxbuild run WordCards.xcodeproj --json
+kxapp build WordCards.xcodeproj --json --no-ipa
+kxapp run WordCards.xcodeproj --json
 ```
 
 真机运行需要使用者自己的已信任设备与开发签名。
@@ -87,7 +87,7 @@ kxbuild run WordCards.xcodeproj --json
 
 ## 视频教程
 
-这个项目配有视频系列「单词卡实战」（5 集），一步一步用 KXBuild 从新建项目做到完成。
+这个项目配有视频系列「单词卡实战」（5 集），一步一步用 KXApp 从新建项目做到完成。
 
 仓库里是最终版本。跟着视频做的时候，可以按下表找到每一集新建或改动的文件。第 1 集要用的词表在 [WordCards/Resources/Decks.plist](WordCards/Resources/Decks.plist)。
 
@@ -106,7 +106,7 @@ kxbuild run WordCards.xcodeproj --json
 Debug 版本带 18 项自检（卡片状态、学习顺序、归档、坏文件恢复、自带词表），用启动参数在真机上运行，结果打在日志里：
 
 ```bash
-kxbuild run WordCards.xcodeproj --args -WCSelfTest --wait-logs 4s --log-file selftest.jsonl
+kxapp run WordCards.xcodeproj --args -WCSelfTest --wait-logs 4s --log-file selftest.jsonl
 grep -o '\[selftest\][^"]*' selftest.jsonl
 ```
 
