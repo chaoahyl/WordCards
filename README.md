@@ -1,5 +1,7 @@
 # WordCards 单词卡
 
+简体中文 | [English](README.en.md)
+
 用 Objective-C + UIKit 写的背单词 App，最后加了一段 Swift（OC / Swift 混编）。界面全部用代码写，没有 storyboard 页面，最低支持 iOS 15，只支持 iPhone 竖屏。
 
 - **卡组**：自带日常英语、旅行英语两组，每组 30 个词；列表右边的圆环显示这组词的熟悉程度。
