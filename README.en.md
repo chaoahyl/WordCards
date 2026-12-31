@@ -89,7 +89,9 @@ Running on a device needs your own trusted iPhone and a development signature.
 
 ## Video tutorial
 
-This project comes with a 5-part video series that builds the app step by step with KXApp, from a new project to the finished app.
+This project comes with a 5-part video series that builds the app step by step with KXApp, from a new project to the finished app. Part 1:
+
+- Bilibili (Chinese): <https://www.bilibili.com/video/BV1BaUSz5E4W>
 
 The repository contains the final version. This table shows which files each part adds or changes. The word list for part 1 is [WordCards/Resources/Decks.plist](WordCards/Resources/Decks.plist).
 
